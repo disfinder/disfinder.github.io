@@ -14,7 +14,7 @@ tags:
 
 It's April 2026 outside (though the weather says February), the scythe of artificial intelligence is marching across the planet, mowing down dinosaurs, and tech giants are laying off people by the thousands.
 <!--more-->
-![alt text](image-1.png)
+![alt text](image-1.jpg)
 
 ## Retropost
 Out of superstition and some fear that "we'll share good news and then something will go wrong" — we never tell anyone anything in advance.
@@ -48,7 +48,7 @@ When hopes don't come true — it hurts. The imaginary curtains had to come down
 
 ## Second Attempt
 Unexpectedly, an interesting option appears near us at a very attractive price.
-![birch](image.png)
+![birch](image.jpg)
 
 Since we don't have to drive far, and wandering through someone's house is quite interesting, we go look.
 We like it — great. Not too old, two-zone air conditioning, heating, attic (!!!), fireplace, porch, yard — just great. It seemed there was even a garage, or a basement, or both (which would be a total jackpot).

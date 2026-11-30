@@ -60,6 +60,16 @@ jobs:
             --gc \
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Check site size
+        # GitHub Pages sites may be no larger than 1 GB; large images should go through `make shrink-images`
+        run: |
+          size=$(du -sm public | cut -f1)
+          echo "Built site: ${size} MB"
+          if [ "$size" -gt 900 ]; then
+            echo "::warning::Built site is ${size} MB, close to the 1 GB GitHub Pages limit"
+          fi
+          find content -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \) -size +2M \
+            -printf '::warning file=%p::Image is %s bytes, run make shrink-images\n'
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

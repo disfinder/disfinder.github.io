@@ -23,9 +23,9 @@ categories:
 
 Кухонна шафа синього кольору, основним призначенням якої має стати розміщення 3Д-принтерів та супутнього барахла.
 
-{{< img-thumb-cap "tardis/0001_tardis_itself.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0001_tardis_itself.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tardis/0002_tardis_itself.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0002_tardis_itself.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ## План
 
@@ -67,19 +67,19 @@ categories:
 
 ### Замки на двері
 
-{{< img-thumb-cap "tardis/0003_door_lock.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0003_door_lock.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Плита для Калькулона
 
-{{< img-thumb-cap "tardis/0004_slab_for_calculon.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0004_slab_for_calculon.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Вінілова звукоізоляція
 
-{{< img-thumb-cap "tardis/0005_vynil_insulation.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0005_vynil_insulation.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Принтери розміщено
 
-{{< img-thumb-cap "tardis/0006_printers_in_place.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0006_printers_in_place.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Стопери для поличок
 
@@ -87,11 +87,11 @@ categories:
 
 Якщо прицьому поличка із барахлом буде над принтером - біда. Нехитрим способом заблокувавши висування поличок вперед тої біди можна уникнути.
 
-{{< img-thumb-cap "tardis/0007_shelf_stoppers.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0007_shelf_stoppers.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tardis/0008_shelf_stoppers.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0008_shelf_stoppers.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tardis/0009_shelf_stoppers.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0009_shelf_stoppers.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Ізоляція ущілнювачем
 
@@ -136,4 +136,4 @@ categories:
 
 Єдиний успішний проект - і той довелося відпустити в світ :)
 
-{{< img-thumb-cap "tardis/0013_tardis-goodbye.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0013_tardis-goodbye.jpg" "400x" >}}{{</ img-thumb-cap >}}

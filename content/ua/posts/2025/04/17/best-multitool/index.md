@@ -15,9 +15,9 @@ tags:
 
 Міняються ключі, ліхтарики, шнурки - але незмінними залишаються планка памʼяті на 1Мб від першого компʼютера та лезерманчик.
 
-{{< img-thumb-cap "tools/multitools/leatherman-style-on-keys-01.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/leatherman-style-on-keys-01.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/style-and-skeletool.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/style-and-skeletool.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 В нього є недоліки - ніж не фіксується, з роками почав трошки погано складатися, та все рівно залишається найбільш зручним і вживаним інструментом - виявилося що ножниці куди як частіше треба за пласкогубці, і відкрити конверта чи підрізати якусь там ниточку або пакунок вже на автоматі тягнеться рука до ключів.
 
@@ -33,7 +33,7 @@ tags:
 
 Альтернативою (чи то пак нащадком) стала [MICRA](https://www.leatherman.com/micra-833435.html) - наче як кращий та багатший, але...
 
-{{< img-thumb-cap "tools/multitools/mira.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/mira.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 Карабіну немає - лише мікроскопічне кілечко, тому щоб швидко зняти - треба додавати якийсь 3rdparty карабін, що робить систему більшою.
 
@@ -45,7 +45,7 @@ tags:
 
 І тут ютубом приносить рекламу такого собі [Nextool](https://nextoolstore.com/)- і вже через кілька днів у мене в руках три варіанти, кожен ціною $25-$30.
 
-{{< img-thumb-cap "tools/multitools/nextool-in-boxes.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/nextool-in-boxes.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Nextool E1
 
@@ -53,7 +53,7 @@ tags:
 
 Більше в ньому прикольного немає нічого, бо для ключів він завеликий, а для кишені замаленький. Skeletool для порівняння.
 
-{{< img-thumb-cap "tools/multitools/nextool-e1-and-skeletool.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/nextool-e1-and-skeletool.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 {{< img-thumb-cap "tools/multitools/e1.png" "400x" >}}{{</ img-thumb-cap >}}
 
@@ -65,9 +65,9 @@ tags:
 
 {{< img-thumb-cap "tools/multitools/mini-sailor-scissors.png" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/sailor-scissors-and-micra-01.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/sailor-scissors-and-micra-01.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/sailor-scissors-and-micra-02.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/sailor-scissors-and-micra-02.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Mini Flagship
 
@@ -75,11 +75,11 @@ tags:
 
 Ця бандура у порівнянні із Micra уже більша рази у два, а субʼєктивно то і втричі.
 
-{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-01.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-01.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-02.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-02.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-03.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-03.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ## Nex steps
 

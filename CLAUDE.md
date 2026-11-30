@@ -112,6 +112,21 @@ ln -s "../../../ua/static/img/images" "content/en/static/img/images"
 find content/en -type l | while read f; do [ ! -e "$f" ] && echo "BROKEN: $f"; done
 ```
 
+## Image size
+
+The published site must stay under GitHub Pages' 1 GB limit. `scripts/shrink_images/main.py` (uv project, plumbum) shrinks images in place:
+- max 2000 px on the long edge, JPEG quality 82, PNG through pngquant
+- metadata (EXIF/GPS) stripped
+- opaque photo-PNGs converted to JPG, with their links in markdown rewritten
+
+Requires `brew install imagemagick pngquant uv`. The top-level `static/` is never touched, and neither are links to it (`--exclude static` in the Makefile and hook). Add more exclusions with `--exclude PATH` (repeatable) or `make … EXCLUDE="path ..."`.
+
+- `make shrink-images-install`: `uv sync`, and enables `.githooks/pre-commit`, which shrinks staged images on every commit
+- `make shrink-images`: shrink new/changed images (per git status); `make shrink-images ARGS="-n ..."` for a dry run on given paths
+- `make shrink-images-dry` / `make shrink-images-all`: all tracked images
+
+For EN translations, shrink the UA images first (or commit them through the hook), then copy them to `content/en/`. A `.png` may have become a `.jpg`.
+
 ## Git
 
 **Do not create git commits autonomously.** Only commit when the user explicitly asks you to.

@@ -42,7 +42,7 @@ The boring installation screenshots follow, because I took them, even though the
 Hopefully it's not leaking my LAN-shared documents to the Chinese government...
 
 Well damn, there's a Russian localization but no normal one...
-![Well damn, there's a Russian localization but no normal one...](image-21.png)
+![Well damn, there's a Russian localization but no normal one...](image-21.jpg)
 
 ## Boring Installation Screenshots
 

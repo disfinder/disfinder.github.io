@@ -23,7 +23,7 @@ So I ended up ordering $180 worth of stuff in total...
 
 I'd been meaning to get a `PTFE adapter` for a long time, and a `Tube coupler` too — one thing led to another and there you go...
 
-![order](image.png)
+![order](image.jpg)
 
 ## The Camera
 

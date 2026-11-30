@@ -22,6 +22,6 @@ But for old-school folks like me, a pleasant surprise was that the speaker can i
 
 With the help of my wife I found a spot for it — and joined the ranks of devoted Sonos fans, becoming an unpaid ambassador.
 
-![alt text](image.png)
+![alt text](image.jpg)
 
 The design is quite understated (a matchbox for scale), but this little brick sounds very, very pleasant. At least to my non-audiophile ears — besides some Soviet-era speakers and Koss Porta Pro headphones, I haven't heard much else in my life.)
