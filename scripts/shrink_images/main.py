@@ -3,7 +3,8 @@
 - resize to at most --max px on the long edge (never enlarges)
 - re-encode: JPEG at --quality, PNG through pngquant; strip metadata (EXIF, GPS)
 - convert opaque photo-PNGs to JPG and rewrite their links in markdown
-- replace a file only if it gets at least --min-gain % smaller, so re-running changes nothing
+- replace a file only if it gets at least --min-gain % smaller, and never quantize or convert
+  a palette PNG again unless it is resized, so re-running changes nothing
 
 With no paths, processes images that are new, modified or staged according to git.
 Nothing under an --exclude path is changed: no images, and no links in its files
@@ -17,6 +18,7 @@ import argparse
 import hashlib
 import re
 import shutil
+import struct
 import sys
 import tempfile
 from dataclasses import dataclass
@@ -27,6 +29,8 @@ from plumbum import CommandNotFound, ProcessExecutionError, local
 IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png"}
 JPG_SUFFIXES = (".jpg", ".JPG", ".jpeg", ".JPEG")
 SRGB_PROFILE = Path("/System/Library/ColorSync/Profiles/sRGB Profile.icc")
+PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
+PNG_PALETTE = 3  # IHDR colour type of an indexed PNG, which is what pngquant writes
 DEFAULT_LANGUAGE = "ua"  # hugo.yaml defaultContentLanguage, served without a /ua prefix
 SITE_URL = rb"(?:https?://(?:www\.)?disfinder\.com)?"
 LINK_DIRS = ("content", "layouts")
@@ -67,6 +71,8 @@ class Shrinker:
     def __init__(self, settings: Settings, cache_dir: Path, excludes: list[Path]):
         self.s = settings
         self.cache_dir = cache_dir
+        # Part of the cache key, so a cache made by an older version of this script is not reused
+        self.script_hash = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()[:12]
         self.excludes = excludes
         self.magick = find_tool("magick")
         self.pngquant = find_tool("pngquant")
@@ -112,7 +118,7 @@ class Shrinker:
         """
         s = self.s
         key = hashlib.sha256(path.read_bytes()).hexdigest()
-        base = self.cache_dir / f"{key}-{s.max_px}-{s.quality}-{s.convert_ratio}"
+        base = self.cache_dir / f"{key}-{self.script_hash}-{s.max_px}-{s.quality}-{s.convert_ratio}"
         png, jpg, decision = (Path(f"{base}.{ext}") for ext in ("png", "jpg", "kind"))
 
         if path.suffix.lower() != ".png":
@@ -122,8 +128,9 @@ class Shrinker:
 
         if not decision.exists():
             profile = self.profile_args(path)
-            self.encode_png(path, png, profile)
-            convert = self.is_opaque(path)
+            quantized = self.is_quantized(path)
+            self.encode_png(path, png, profile, quantize=not quantized)
+            convert = not quantized and self.is_opaque(path)
             if convert:
                 self.encode_jpg(path, jpg, profile)
                 convert = jpg.stat().st_size * 100 <= png.stat().st_size * s.convert_ratio
@@ -151,20 +158,36 @@ class Shrinker:
         )
         tmp.replace(dst)
 
-    def encode_png(self, src: Path, dst: Path, profile: list[str]) -> None:
+    def encode_png(self, src: Path, dst: Path, profile: list[str], quantize: bool) -> None:
         resized = dst.with_name(f"resized-{dst.name}")
         quantized = dst.with_name(f"tmp-{dst.name}")
         self.magick(
             f"{src}[0]", *profile, "-resize", f"{self.s.max_px}x{self.s.max_px}>", "-strip",
             "-define", "png:exclude-chunks=date,time", str(resized),
         )
-        # pngquant exits non-zero when it can't reach the quality floor or the result isn't smaller.
-        rc, _, _ = self.pngquant.run(
-            ["--quality=65-90", "--skip-if-larger", "--strip", "--force", "--output", str(quantized), "--", str(resized)],
-            retcode=None,
-        )
+        rc = 1
+        if quantize:
+            # pngquant exits non-zero when it can't reach the quality floor or the result isn't smaller.
+            rc, _, _ = self.pngquant.run(
+                ["--quality=65-90", "--skip-if-larger", "--strip", "--force", "--output", str(quantized), "--", str(resized)],
+                retcode=None,
+            )
         (quantized if rc == 0 else resized).replace(dst)
         resized.unlink(missing_ok=True)
+
+    def is_quantized(self, path: Path) -> bool:
+        """A palette PNG within --max: pngquant's own output, or a graphic saved that way.
+
+        Such a PNG is neither quantized again nor converted to JPG. pngquant uses the fewest colours that
+        reach --quality relative to its input, so feeding it its own output drops more colours every run
+        (amazon.png: 163 -> 81); and a palette image is a graphic, where JPEG only adds artifacts.
+        """
+        with path.open("rb") as f:
+            header = f.read(26)
+        if header[:8] != PNG_SIGNATURE or header[12:16] != b"IHDR":
+            return False
+        width, height, _, colour_type = struct.unpack(">IIBB", header[16:26])
+        return colour_type == PNG_PALETTE and max(width, height) <= self.s.max_px
 
     @staticmethod
     def can_rename(path: Path) -> bool:
