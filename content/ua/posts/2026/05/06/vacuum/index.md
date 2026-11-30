@@ -27,6 +27,6 @@ Shop Vac- пилосос для гаража - це така штука, що м
 
 Щоб два рази не вставати, я собі купив на 45 літрів та 5.5 кінських сил. Ну шо, сосе!
 
-![dewalt vacuum](image.png)
+![dewalt vacuum](image.jpg)
 
-![dewalt brush](image-1.png)
+![dewalt brush](image-1.jpg)

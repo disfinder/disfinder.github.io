@@ -13,4 +13,4 @@ tags:
 Цікаво, як він виглядає, той Олекзавр...
 
 
-![alt text](oleksaur.png)
+![alt text](oleksaur.jpg)

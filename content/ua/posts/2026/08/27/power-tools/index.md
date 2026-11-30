@@ -24,25 +24,25 @@ tags:
 
 Кілька років тому знижка закинула мене у ["жовту" команду DeWalt](https://www.dewalt.com/en-us/products/power-tools):
 
-{{< img-thumb-cap "tools/dewalt-drills.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dewalt-drills.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 Потім якась чергова "знижка" принесла ще дві батарейки
 
-{{< img-thumb-cap "tools/dewalt/dewalt-batteries-5ah.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dewalt/dewalt-batteries-5ah.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 І покотилося...
 
 Пилосос
-{{< img-thumb-cap "tools/dewalt/dewalt-vacuum.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dewalt/dewalt-vacuum.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 Насос
-{{< img-thumb-cap "tools/dewalt/dewalt-inflator.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dewalt/dewalt-inflator.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 Осцилятор (треба було, а він ще і на знижці з батарейкою був...і)
 {{< img-thumb-cap "tools/dewalt/dewalt-oscillator.png" "200x" >}}{{</ img-thumb-cap >}}
 
 Знову пилосос....
-{{< img-thumb-cap "tools/dewalt/dewalt-vacuum-corded.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dewalt/dewalt-vacuum-corded.jpg" "200x" >}}{{</ img-thumb-cap >}}
 Ой ні, цей не на батарейці, а від розетки - але він класний і тихенький!
 
 ## Червоний
@@ -50,7 +50,7 @@ tags:
 Однак із ящиками у Девольта не так класно і їхня Tough System мені не зайшла.
 Спочатку я купив самий простенький їх ящик. Він виявився досить практичний і зручний - може слугувати як дуже базовий "козьол" - має в кришці повздовжній паз, куди можна покласти брус щоб відпиляти, а ще на ньому можна сидіти і ставати ногами. Однак чи то на той час чи то в принципі - в систему вони не збиралися, а мені хотілося чогось такого модульного, то ж очевидно що я дочекався якоїсь розпродажі і купив собі набір [Packout](https://www.milwaukeetool.com/products/storage-solutions/packout).
 
-{{< img-thumb-cap "tools/packout/packout-stack-with-dewalt.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/packout/packout-stack-with-dewalt.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 Тепер оце думаю що треба було відразу обирати бандерівську червоно-чорну платформу Milwakee - окрім того, що виглядає бомбічно, вона іще і по всіх показниках обходить абсолютно усіх конкурентів, але,
 - а. трохи запізно
@@ -61,11 +61,11 @@ tags:
 
 Ніяких інструментів червоної команди в мене поки що нема, але ....
 АААА, брешу - є !
-{{< img-thumb-cap "tools/milwakee-pry-bar.png" "200x" >}}{{</ img-thumb-cap >}}
-{{< img-thumb-cap "tools/milwakee-pry-bar-001.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/milwakee-pry-bar.jpg" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/milwakee-pry-bar-001.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 ----
-{{< img-thumb-cap "tools/dewalt/dewalt-and-milwakee.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dewalt/dewalt-and-milwakee.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 ## Зелений
 
@@ -80,9 +80,9 @@ tags:
 
 Коротше кажучи, коли кишеня знов зачухалася, я вирішив що осцилятором розпилювати картонні коробки трошки гучно і незручно, і таки купив собі power cutter
 
-{{< img-thumb-cap "tools/ryobi/ryobi-power-cutter.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/ryobi/ryobi-power-cutter.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/ryobi/ryobi-power-cutter-unpacked.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/ryobi/ryobi-power-cutter-unpacked.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 Підманули мене тим, що до нього давали дві бонусні батарейки (разом три!)
 

@@ -21,11 +21,11 @@ The closet isn't meant for residents to access and was kept locked, but given th
 
 The way a bunch of pipes are mounted there in suspension — I'll keep using that as an example of ~~slap-dash~~ good enough for a long time. Hopefully a very long time — I'm a bit scared to see something worse.
 
-![boiler room](01-boiler-room.png)
+![boiler room](01-boiler-room.jpg)
 
-![boiler and pipes](02-pipes.png)
+![boiler and pipes](02-pipes.jpg)
 
-![pipes only](03-pipes.png)
+![pipes only](03-pipes.jpg)
 
 ## The Printer Room
 
@@ -33,9 +33,9 @@ The arrangement of stuff went through several iterations, and I didn't think to 
 
 Because the pipes hang everywhere in mid-air and even run along the walls at an angle rather than flush — every solution had to be fitted around that crooked mess. I sawed down tables, built custom shelves from plywood, brackets, and planks, bought wheeled carts — anything to cram the uncrammable.
 
-![Printer 1](04-printer.png)
+![Printer 1](04-printer.jpg)
 
-![Printer 2](05-printers.png)
+![Printer 2](05-printers.jpg)
 
 ## The Server Room
 
@@ -55,7 +55,7 @@ Hurriedly dismantling the setup and wiping up puddles, I even forgot to photogra
 
 A large vertical plastic pipe "burst" — at the spot where a black patch joined two halves with two clamps. The lower section bent and popped out of its bracket, so water from the upper section flowed down onto everything that was standing below that pipe.
 
-![alt text](06-broken.png)
+![alt text](06-broken.jpg)
 
 Fortunately, only spare parts and filament in bags were stored there, and the pipe itself isn't a sewage line but a condensate drain from the air conditioners and something from the boiler. So the flood turned out to be minor and trivial — there weren't even many puddles; most of the water had collected in small boxes, and the rest was absorbed by the garage mat I'd laid on the floor. And by the time I noticed the flood — nothing was leaking anymore, only the aftermath remained.
 

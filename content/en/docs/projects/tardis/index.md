@@ -20,9 +20,9 @@ categories:
 
 A blue kitchen cabinet, whose primary purpose is to house 3D printers and associated junk.
 
-{{< img-thumb-cap "tardis/0001_tardis_itself.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0001_tardis_itself.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tardis/0002_tardis_itself.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0002_tardis_itself.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ## Plan
 
@@ -64,19 +64,19 @@ A blue kitchen cabinet, whose primary purpose is to house 3D printers and associ
 
 ### Door Locks
 
-{{< img-thumb-cap "tardis/0003_door_lock.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0003_door_lock.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Slab for Calculon
 
-{{< img-thumb-cap "tardis/0004_slab_for_calculon.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0004_slab_for_calculon.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Vinyl Sound Insulation
 
-{{< img-thumb-cap "tardis/0005_vynil_insulation.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0005_vynil_insulation.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Printers in Place
 
-{{< img-thumb-cap "tardis/0006_printers_in_place.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0006_printers_in_place.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Shelf Stoppers
 
@@ -84,11 +84,11 @@ Why they are needed: shelves rest on four pins, and if you slide a shelf forward
 
 If a shelf loaded with junk is sitting above a printer — that's trouble. A simple way to prevent this is to block the shelves from sliding forward.
 
-{{< img-thumb-cap "tardis/0007_shelf_stoppers.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0007_shelf_stoppers.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tardis/0008_shelf_stoppers.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0008_shelf_stoppers.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tardis/0009_shelf_stoppers.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tardis/0009_shelf_stoppers.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Foam Seal Insulation
 

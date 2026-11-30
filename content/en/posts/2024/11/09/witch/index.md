@@ -11,6 +11,6 @@ tags:
 The "Witch" has arrived.
 <!--more-->
 
-{{< img-thumb-cap "tools/witch/box.png" "200x" >}}Box{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/witch/box.jpg" "200x" >}}Box{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/witch/knife.png" "200x" >}}Knife{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/witch/knife.jpg" "200x" >}}Knife{{</ img-thumb-cap >}}

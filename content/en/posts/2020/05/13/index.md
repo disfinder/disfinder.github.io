@@ -20,6 +20,6 @@ And to answer the question, "why bother with [all that fuss](/en/posts/2020/05/0
 
 And the classic — one blonde among all the black ones. Unfortunately, six weren't to be found, so I had to make do with four.
 
-![alt text](image.png)
+![alt text](image.jpg)
 
 Just occurred to me — what's going to happen when the kids come along?...

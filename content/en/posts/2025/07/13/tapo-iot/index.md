@@ -21,7 +21,7 @@ Since the [Tardis](/en/docs/projects/tardis/) project (currently unfinished) is 
 
 IKEA is too far away, and on Amazon you can cheaply get Chinese TP-LINK under the TAPO brand. I already have a Wi-Fi extender from TP-Link and honestly have no complaints other than the potential backdoors for the party — so I stocked up on TAPO sensors.
 
-![IOT set](image-1.png)
+![IOT set](image-1.jpg)
 
 ## Hub
 
@@ -31,21 +31,21 @@ The hub can also make various sounds: doorbells of different kinds, alarm signal
 
 Plugged it in, connected it in the mobile app, all good.
 
-![hub](image-2.png)
+![hub](image-2.jpg)
 
 ## Sensor with a screen
 
 Although one sensor can actually work without the hub — it has an `e-ink` display and can show its readings (temperature and humidity) right on its face. And once connected to the hub, it starts collecting and reporting its measurements to a Chinese server, after which you can view both live and historical data (2 years, I think).
 `
-![screen-sensor-1](image-3.png)
+![screen-sensor-1](image-3.jpg)
 
-![screen-sensor-2](image-4.png)
+![screen-sensor-2](image-4.jpg)
 
 ## Screenless sensors
 
 The cheaper sensors that also measure temperature and humidity but only report to the hub — no screen — I've bought several of those.
 
-![sensor-1](image-5.png)
+![sensor-1](image-5.jpg)
 
 ## Freezer monitoring
 

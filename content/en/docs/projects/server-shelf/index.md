@@ -38,14 +38,14 @@ I also saw that there are [such inserts for racks](https://navepoint.com/navepoi
 
 ## How it all began
 
-![Verter-01](image.png)
-![Verter-02](image-1.png)
+![Verter-01](image.jpg)
+![Verter-02](image-1.jpg)
 
 ## How it all ended
 
-![Disassembled](image-2.png)
-![Sawed apart](image-3.png)
-![alt text](image-4.png)
-![alt text](image-5.png)
-![alt text](image-6.png)
-![Buried](image-7.png)
+![Disassembled](image-2.jpg)
+![Sawed apart](image-3.jpg)
+![alt text](image-4.jpg)
+![alt text](image-5.jpg)
+![alt text](image-6.jpg)
+![Buried](image-7.jpg)

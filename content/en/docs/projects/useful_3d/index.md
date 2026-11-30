@@ -25,15 +25,15 @@ A collection of things I have printed and keep printing for practical use or fun
 
 This is probably the best of the best — I printed a pile of variants and a ton of propellers, for myself and for friends.
 
-![disassembled](images/propeller/copter-001.png)
+![disassembled](images/propeller/copter-001.jpg)
 
-![Max](images/propeller/copter-max.png)
+![Max](images/propeller/copter-max.jpg)
 
-![Banderivsky](images/propeller/copter-band.png)
+![Banderivsky](images/propeller/copter-band.jpg)
 
-![Zhyve Belarus](images/propeller/copter-rb.png)
+![Zhyve Belarus](images/propeller/copter-rb.jpg)
 
-![Toroidal](images/propeller/copter-tor.png)
+![Toroidal](images/propeller/copter-tor.jpg)
 
 ## Tiny Bins
 
@@ -42,11 +42,11 @@ This is probably the best of the best — I printed a pile of variants and a ton
 Wonderful small boxes for tiny parts that can be stacked inside larger boxes with lids, which in turn fit into a big holder. Super.
 For this model I even "customized" a divider to split the smallest bins into 4 sections — and glued that divider into the bins.
 
-![two-stories](images/tiny-bins/bins-two-story.png)
-![screws](images/tiny-bins/bins-001.png)
-![divider](images/tiny-bins/bins-divider.png)
-![alt text](images/tiny-bins/bins-002.png)
-![holder](images/tiny-bins/bins-holder.png)
+![two-stories](images/tiny-bins/bins-two-story.jpg)
+![screws](images/tiny-bins/bins-001.jpg)
+![divider](images/tiny-bins/bins-divider.jpg)
+![alt text](images/tiny-bins/bins-002.jpg)
+![holder](images/tiny-bins/bins-holder.jpg)
 
 ## Catch-All Trays
 

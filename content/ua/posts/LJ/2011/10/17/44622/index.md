@@ -11,12 +11,12 @@ tags:
 
 Кризи ми не боїмось - салом ми запасемось!
 
-![alt text](image.png)
+![alt text](image.jpg)
 
-![alt text](image-1.png)
+![alt text](image-1.jpg)
 
-![alt text](image-2.png)
+![alt text](image-2.jpg)
 
-![alt text](image-3.png)
+![alt text](image-3.jpg)
 
 Щоправда, на всю зиму може і не вистачити, але все рівно, коли в холодильнику стоїть така коробочка - якось на душі легше і приємніше.

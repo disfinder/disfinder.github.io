@@ -19,33 +19,33 @@ date: 2024-01-06T21:20:06-05:00
 ### Павербанк-зарядка
 
 На розпродажу вихопив по знижці 5ти ампер-годинний павербанк, що заряджається із розетки.
-{{< img-thumb-cap "devices/powerbank_charger_anker.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "devices/powerbank_charger_anker.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 ## Обценьки
 
 ### Набір прецизійних викруток
 
 Куплені на аліекспресі, ручка та набір біт у металевому кейсі.
-{{< img-thumb-cap "tools/wiha_screwdriver.png" "200x" >}}{{</ img-thumb-cap >}}  
+{{< img-thumb-cap "tools/wiha_screwdriver.jpg" "200x" >}}{{</ img-thumb-cap >}}  
 [Пост](/posts/2020/08/19/)
 
 ### Штангенциркуль
 
 Штангель взагалі штука потрібна у господарстві, а особливо коли треба щось поміряти для 3Д-друку.
-{{< img-thumb-cap "tools/calipers.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/calipers.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 ### Паяльні пласкогубці
 
 Штука затискати проводки, аби їх спаяти. Така собі альтернатива "третьої руки".
-{{< img-thumb-cap "tools/welding_pliers.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/welding_pliers.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 ### Dewalt drill & impact driver
 
-{{< img-thumb-cap "tools/dewalt-drills.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dewalt-drills.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 ### Dremel. Справжній
-{{< img-thumb-cap "tools/dremel/dremel-box.png" "200x" >}}{{</ img-thumb-cap >}}
-{{< img-thumb-cap "tools/dremel/dremel-open.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dremel/dremel-box.jpg" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/dremel/dremel-open.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 
 ## Кемпінг
@@ -80,19 +80,19 @@ date: 2024-01-06T21:20:06-05:00
 
 ### Гітари
 
-{{< img-thumb-cap "toys/guitars/two-001.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "toys/guitars/two-001.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 #### Гіта
 
 Акустична Yamaha FG800
-{{< img-thumb-cap "toys/guitars/fg800.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "toys/guitars/fg800.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 #### Зіта
 
 Класична Yamaha C40
-{{< img-thumb-cap "toys/guitars/c40.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "toys/guitars/c40.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
 #### Для маленьких ігрунів
 
 Yamaha Guitalele GL1
-{{< img-thumb-cap "toys/guitars/g1.png" "200x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "toys/guitars/g1.jpg" "200x" >}}{{</ img-thumb-cap >}}
