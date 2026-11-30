@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Shrink staged images before they are committed (scripts/shrink_images/main.py).
+# Enable once per clone: make shrink-images-install   (or: git config core.hooksPath .githooks)
+# Skip once: git commit --no-verify
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+
+images=()
+while IFS= read -r -d '' f; do
+  case $(printf '%s' "$f" | tr '[:upper:]' '[:lower:]') in
+    *.png | *.jpg | *.jpeg) images+=("$f") ;;
+  esac
+done < <(git diff -z --cached --name-only --diff-filter=AM -- content)
+[ ${#images[@]} -gt 0 ] || exit 0
+
+if ! command -v uv > /dev/null; then
+  echo "pre-commit: uv not found, can't shrink images (brew install uv, or commit with --no-verify)" >&2
+  exit 1
+fi
+
+# The hook stages the working-tree version of every file it touches, so those must match what is staged.
+if ! git diff --quiet -- "${images[@]}"; then
+  echo "pre-commit: these staged images also have unstaged changes; stage or stash them first:" >&2
+  git diff --name-only -- "${images[@]}" >&2
+  exit 1
+fi
+
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+# static/ is never touched, same as in the Makefile.
+shrink=(uv run --quiet --project scripts/shrink_images scripts/shrink_images/main.py --exclude static --cache "$tmp/cache")
+
+# Dry run first, to find the markdown files whose image links would be rewritten.
+"${shrink[@]}" -n --changed-list "$tmp/dry" "${images[@]}" > /dev/null
+blocked=()
+while IFS= read -r f; do
+  case $f in *.md | *.html) ;; *) continue ;; esac
+  if ! git ls-files --error-unmatch -- "$f" > /dev/null 2>&1 || ! git diff --quiet -- "$f"; then
+    blocked+=("$f")
+  fi
+done < "$tmp/dry"
+if [ ${#blocked[@]} -gt 0 ]; then
+  echo "pre-commit: these files need their image links updated but are untracked or have unstaged changes;" >&2
+  echo "stage them first:" >&2
+  printf '  %s\n' "${blocked[@]}" >&2
+  exit 1
+fi
+
+"${shrink[@]}" --changed-list "$tmp/changed" "${images[@]}"
+if [ -s "$tmp/changed" ]; then
+  tr '\n' '\0' < "$tmp/changed" | xargs -0 git add -A --
+fi
