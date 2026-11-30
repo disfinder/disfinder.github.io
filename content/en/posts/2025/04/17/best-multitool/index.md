@@ -15,9 +15,9 @@ My favorite multitool for a good decade now has been the Leatherman Style CS.
 
 Keys change, flashlights change, laces change — but the 1MB RAM stick from my first computer and the little Leatherman stay constant.
 
-{{< img-thumb-cap "tools/multitools/leatherman-style-on-keys-01.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/leatherman-style-on-keys-01.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/style-and-skeletool.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/style-and-skeletool.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 It has its flaws — the knife doesn't lock, and over the years it started folding a bit reluctantly — but it's still the most convenient and most-used tool I own. It turned out that scissors are needed far more often than pliers, and opening an envelope, trimming a thread, or cutting open a package has become pure muscle memory: hand goes straight for the keys.
 
@@ -33,7 +33,7 @@ You'd think it's no big deal, just a $50 question — but no, the sneaky Leather
 
 The alternative (or rather the successor) turned out to be the [MICRA](https://www.leatherman.com/micra-833435.html) — supposedly better and more feature-rich, but...
 
-{{< img-thumb-cap "tools/multitools/mira.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/mira.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 There's no carabiner — just a microscopic little ring, so to detach it quickly you have to add some 3rd-party carabiner, which makes the whole setup bulkier.
 
@@ -45,7 +45,7 @@ Annoying.
 
 Then YouTube serves me an ad for something called [Nextool](https://nextoolstore.com/) — and within a few days I have three variants in my hands, each priced at $25–$30.
 
-{{< img-thumb-cap "tools/multitools/nextool-in-boxes.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/nextool-in-boxes.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Nextool E1
 
@@ -53,7 +53,7 @@ This is the one that showed up in the video, and what's neat about it is that it
 
 That's about all that's neat about it, because it's too big for a keychain and too small for a pocket. Skeletool shown for comparison.
 
-{{< img-thumb-cap "tools/multitools/nextool-e1-and-skeletool.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/nextool-e1-and-skeletool.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 {{< img-thumb-cap "tools/multitools/e1.png" "400x" >}}{{</ img-thumb-cap >}}
 
@@ -65,9 +65,9 @@ In person, though, it's so chunky and huge compared to the Micra that the bonus 
 
 {{< img-thumb-cap "tools/multitools/mini-sailor-scissors.png" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/sailor-scissors-and-micra-01.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/sailor-scissors-and-micra-01.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/sailor-scissors-and-micra-02.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/sailor-scissors-and-micra-02.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ### Mini Flagship
 
@@ -75,11 +75,11 @@ The [Mini Flagship](https://nextoolstore.com/products/mini-flagship%E4%B8%A8next
 
 This beast is already about twice the size of the Micra, and subjectively it feels like three times.
 
-{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-01.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-01.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-02.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-02.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-03.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/multitools/mini-flagship-and-micra-03.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 ## Next steps
 

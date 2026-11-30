@@ -40,8 +40,8 @@ tags:
 
 
 ## Старий кран
-![кран](image.png)
+![кран](image.jpg)
 
 
 ## Новий кран
-![alt text](image-1.png)
+![alt text](image-1.jpg)

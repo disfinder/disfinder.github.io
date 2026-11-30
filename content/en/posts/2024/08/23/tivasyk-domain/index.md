@@ -9,6 +9,6 @@ tags:
 ---
 An era has passed
 <!--more-->
-![casino screenshot](image.png)
+![casino screenshot](image.jpg)
 
 A Belarusian casino, who would have thought...

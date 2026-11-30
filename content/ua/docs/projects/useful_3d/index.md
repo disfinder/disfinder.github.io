@@ -25,15 +25,15 @@ tags:
 
 Це мабуть best of the best, надрукував гору варіантів і купу пропелерів, собі і друзям.
 
-![розібраний](images/propeller/copter-001.png)
+![розібраний](images/propeller/copter-001.jpg)
 
-![Max](images/propeller/copter-max.png)
+![Max](images/propeller/copter-max.jpg)
 
-![Бандерівський](images/propeller/copter-band.png)
+![Бандерівський](images/propeller/copter-band.jpg)
 
-![Живе Бєларусь](images/propeller/copter-rb.png)
+![Живе Бєларусь](images/propeller/copter-rb.jpg)
 
-![Toroidal](images/propeller/copter-tor.png)
+![Toroidal](images/propeller/copter-tor.jpg)
 
 ## Tiny Bins
 
@@ -42,11 +42,11 @@ tags:
 Шикарні маленькі коробочки для дрібʼязку, які можна поскладати у більші коробочки із кришками, а в свою чергу - у велику тримачку. Супер.  
 Для цієї моделі я навіть "скастомайзив" перегородку, щоб поділити малесенькі біни на 4 частини - і вклеював ту перегородку у біни.
 
-![two-stories](images/tiny-bins/bins-two-story.png)
-![screws](images/tiny-bins/bins-001.png)
-![divider](images/tiny-bins/bins-divider.png)
-![alt text](images/tiny-bins/bins-002.png)
-![holder](images/tiny-bins/bins-holder.png)
+![two-stories](images/tiny-bins/bins-two-story.jpg)
+![screws](images/tiny-bins/bins-001.jpg)
+![divider](images/tiny-bins/bins-divider.jpg)
+![alt text](images/tiny-bins/bins-002.jpg)
+![holder](images/tiny-bins/bins-holder.jpg)
 
 ## Catch-All Trays
 

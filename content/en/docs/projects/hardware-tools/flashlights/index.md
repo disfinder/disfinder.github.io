@@ -20,7 +20,7 @@ Light is an important part of life.
 | price | $3.28 |
 
 
-![Alonefire-small](image-11.png)
+![Alonefire-small](image-11.jpg)
 
 AliExpress listing name: `USA EU Hot SK68 CREE XPE Q5 LED Mini Flashlight Portable Zoomable CREE Q5 led torch flashlight lamp Lighting For AA or 14500`
 
@@ -35,7 +35,7 @@ My goto flashlight. Small, fits in a bag pocket and in your mouth if you need bo
 
 
 
-![alonefire-big](image-12.png)
+![alonefire-big](image-12.jpg)
 
 AliExpress listing name: `Powerful G700 Flashlight XML T6 L2 led Aluminum Waterproof Zoom Camping Torch Tactical light AAA 18650 Rechargeable Battery`
 
@@ -52,7 +52,7 @@ The first one eventually lost an unequal battle with a curious child, the second
 | price | ~$15 |
 |       |      |
 
-![alt text](image.png)
+![alt text](image.jpg)
 
 Bought for camping and turned out to be a superb headlamp:
 
@@ -63,7 +63,7 @@ Bought for camping and turned out to be a superb headlamp:
 - bright enough and drains batteries extremely slowly
 - has brightness adjustment
 - with a simple life hack turns a water bottle into a table lamp
-![alt text](image-1.png)
+![alt text](image-1.jpg)
 
 Liked it so much that I bought another one, a red one — and it turned out to have no red LED. How does that even happen?
 
@@ -75,7 +75,7 @@ Liked it so much that I bought another one, a red one — and it turned out to h
 | price | $36.95 |
 |       |        |
 
-![alt text](image-2.png)
+![alt text](image-2.jpg)
 
 Wanted a flashlight from a premium brand. Charges via USB-C, has a red LED and several light modes (two LEDs, spotlight and floodlight). Hits quite bright, but isn't adjustable. To turn on — you have to press and hold the button (annoying). IP66 water resistant. Attaches to the head with a thin elastic band that presses a bit uncomfortably.
 Bottom line — more expensive and worse than the Energizer...
@@ -130,7 +130,7 @@ The flashlight itself — not much to say. Very similar to the big Alonefire fro
 | year  | 2025                             |
 | price | ~~$55.99~~  $33.59+tax on sale   |
 
-![Sofirn](image-3.png)
+![Sofirn](image-3.jpg)
 
 This thing is some kind of incredible wonder-weapon:
 

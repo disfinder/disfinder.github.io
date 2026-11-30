@@ -22,10 +22,10 @@ tags:
 
 ### Старий фільтр
 Старий фільтр виглядав отак
-![старий фільтр](image.png)
+![старий фільтр](image.jpg)
 
 А [3Д-модельований фільтр](https://www.printables.com/model/1043787-pet-water-fountain-filter-refillable-fofnon-brand) - отак
-![старий фільтр 3д модель](image-1.png)
+![старий фільтр 3д модель](image-1.jpg)
 
 ## Новий фільтр
 Новий фільтр виглядає отак
@@ -44,7 +44,7 @@ tags:
 ![two compartment](two_compartment_filter_preview.png)
 
 а насправді друкувалася отак
-![фільтр надрукований](image-3.png)
+![фільтр надрукований](image-3.jpg)
 
 Купа супорту зовні і всередині, дуже неоптимально і страшно - хоча в цілому дещо функціонально.
 
@@ -65,11 +65,11 @@ Apply your best knowledge of 3D-printing design and modeling, try to avoid suppo
 за 5 годин (із яких скількись він сидів чекав поки я клікну "продовжити" бо скінчилися якісь там ресурси на запуск інструментів) він мені видав оновлену модель - 3MF файл і перероблену OpenSCAD програму - яка друкувалася без жодного суппорту і була на 4 мм вищою аніж треба - що вирішилося зміною одного параметра у OpenSCAD.
 ### Новий дизайн
 ![new design](image-5.png)
-![new design printed](image-8.png)
+![new design printed](image-8.jpg)
 ### v0.6.0 і 0.5.4 поряд
-![new vs old](image-6.png)
+![new vs old](image-6.jpg)
 ### v0.6.0 і куплений фільтр
-![new vs bought one](image-7.png)
+![new vs bought one](image-7.jpg)
 
 ## Висновки
 Прогрес за 4 місяці просто фантастичний.

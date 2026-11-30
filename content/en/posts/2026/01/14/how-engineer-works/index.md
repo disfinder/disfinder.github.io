@@ -14,7 +14,7 @@ One day my kid will ask me: "Dad, how do engineers work?" and I'll tell this sto
 
 While the motorcycle isn't riding and is wintering in the parking lot, its battery needs to be charged from time to time. For convenience, people usually run a little cable with a connector somewhere accessible — so you can plug in the charger more easily.
 
-![alt text](image.png)
+![alt text](image.jpg)
 
 One spring, at the start of the season, it was time for me to charge up. I plug the charger into that connector — and it's a smart one: it lit up a special indicator saying "polarity reversed" and, rather than damaging the battery, simply refused to charge.
 I thought to myself: damn, whoever installed this cable really managed to mix up two wires.

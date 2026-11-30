@@ -40,7 +40,7 @@ Much worse — clicking that button doesn't repair anything; it downloads the pa
 
 The freshly installed new major version shows that there's an even newer minor version available. Couldn't it just install the latest one right away? Apparently not. Well, at least it's something. Another 20 minutes of internal magic — and now the `Repair` button works.
 {{% details "Uninformative screenshot of the updater" "..." %}}
-![Alt text](image-3.png)
+![Alt text](image-3.jpg)
 ![Alt text](image-4.png)
 {{% /details %}}
 

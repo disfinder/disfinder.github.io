@@ -82,7 +82,7 @@ date: 2025-01-14T21:20:06-05:00
 ~~Фотографій поки не знайшлося.~~  
 Фотографія знайшлася із часів коли Дюрон вже перейшов у спадок батькам, хоча і до того, як на ньому був встановлений лінукс - 2007 рік.
 
-{{< img-thumb-cap "computers/0030-duron/image.png" "400x" >}}Duron 750{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0030-duron/image.jpg" "400x" >}}Duron 750{{</ img-thumb-cap >}}
 
 ### Відеокарта GeForce 32Мб
 
@@ -120,7 +120,7 @@ date: 2025-01-14T21:20:06-05:00
 
 Навіщось купив собі нетбук. Начитався, і придбав. На той час їх уже не випускали, бо на відміну від мене, більшості було ясно, що нетбуки нікому не треба. Тому купив поюзаний, із підгулявшою батарейкою. 
 
-{{< img-thumb-cap "computers/0060-acer-eee/image.png" "400x" >}}Acer eeePC{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0060-acer-eee/image.jpg" "400x" >}}Acer eeePC{{</ img-thumb-cap >}}
 
 ## 2016: Macbook Pro 2014 13"
 
@@ -137,10 +137,10 @@ date: 2025-01-14T21:20:06-05:00
 Ясна річ, у цьому ноуті нічого не апгрейдилось, окрім термопасти.
 
 
-{{< img-thumb-cap "computers/0070-macbook2014/image.png" "400x" >}}Macbook Pro 2014"{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0070-macbook2014/image.jpg" "400x" >}}Macbook Pro 2014"{{</ img-thumb-cap >}}
 
 
-{{< img-thumb-cap "computers/0070-macbook2014/image-02.png" "400x" >}}Macbook Pro 2014"{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0070-macbook2014/image-02.jpg" "400x" >}}Macbook Pro 2014"{{</ img-thumb-cap >}}
 
 ## 2022: Macbook Pro 2021 M1 14"
 
@@ -152,7 +152,7 @@ date: 2025-01-14T21:20:06-05:00
 |  Screen        | 3024 × 1964 |
 |  Price         | $4000       |
 
-{{< img-thumb-cap "computers/0080-macbook-m1/image-01.png" "400x" >}}Macbook Pro M1 Max 2021"{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0080-macbook-m1/image-01.jpg" "400x" >}}Macbook Pro M1 Max 2021"{{</ img-thumb-cap >}}
 
 
-{{< img-thumb-cap "computers/0080-macbook-m1/image-02.png" "400x" >}}Macbook Pro M1 Max 2021"{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0080-macbook-m1/image-02.jpg" "400x" >}}Macbook Pro M1 Max 2021"{{</ img-thumb-cap >}}

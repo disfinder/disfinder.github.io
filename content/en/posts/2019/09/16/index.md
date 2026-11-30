@@ -35,7 +35,7 @@ The second stroke of luck came when I stumbled across this [small sling bag](htt
 
 and at the same time it is compact enough to be worn under a jacket, for example — if you put it on facing forward. In general, the ability to wear it both forward and backward is the killer feature of single-strap bags, as we remember. I only did a small upgrade to the zipper pulls, replacing them with more patriotic ones:
 
-![alt text](image.png)
+![alt text](image.jpg)
 
 So the backpack mostly stays home now — that's how practical and spacious (yet simultaneously compact) this Palkle turned out to be.
 

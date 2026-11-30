@@ -20,7 +20,7 @@ date: 2026-01-30T00:56:06-05:00
 | ціна | $3.28 |
 
 
-![Alonefire-small](image-11.png)
+![Alonefire-small](image-11.jpg)
 
 Назва на Aliexpress: `USA EU Hot SK68 CREE XPE Q5 LED Mini Flashlight Portable Zoomable CREE Q5 led torch flashlight lamp Lighting For AA or 14500`
 
@@ -35,7 +35,7 @@ date: 2026-01-30T00:56:06-05:00
 
 
 
-![alonefire-big](image-12.png)
+![alonefire-big](image-12.jpg)
 
 Назва на Алі: `Powerful G700 Flashlight XML T6 L2 led Aluminum Waterproof Zoom Camping Torch Tactical light AAA 18650 Rechargeable Battery`
 
@@ -52,7 +52,7 @@ date: 2026-01-30T00:56:06-05:00
 | ціна | ~$15 |
 |      |      |
 
-![alt text](image.png)
+![alt text](image.jpg)
 
 Купувався на кемпінг і виявився суперовим налобним ліхтариком:
 
@@ -63,7 +63,7 @@ date: 2026-01-30T00:56:06-05:00
 - світить достатньо яскраво і батарейки садить супер повільно
 - є регулювання яскравості
 - простецьким лайфхаком перетворює банку води на настільну лампу
-![alt text](image-1.png)
+![alt text](image-1.jpg)
 
 Так сподобався, що купив ще один, червоний - а він виявився без червоного діода. Ну як так?
 
@@ -75,7 +75,7 @@ date: 2026-01-30T00:56:06-05:00
 | ціна | $36.95 |
 |      |        |
 
-![alt text](image-2.png)
+![alt text](image-2.jpg)
 
 Захотілося ліхтаря від мажорного бренду. Заряджається по USB-C, має червоний діод і кілька режимів світла (два діоди, spotlight і floodlight). Лупашить досить яскраво, але не регулюється. Щоб включити - треба кнопку натискати і тримати (бісить). IP66 water resistant. До голови вішається тоненькою резинкою, яка трошки неприємно тисне.  
 У підсумку - дорожче і гірше за Енерджайзер...
@@ -130,7 +130,7 @@ date: 2026-01-30T00:56:06-05:00
 | рік  | 2025                             |
 | ціна | ~~$55.99~~  $33.59+tax по знижці |
 
-![Sofirn](image-3.png)
+![Sofirn](image-3.jpg)
 
 Це якась неймовірна вундервафля:
 

@@ -13,4 +13,4 @@ From now on I demand to be called **OLEKSAUR**!
 Curious what he looks like, that Oleksaur...
 
 
-![alt text](oleksaur.png)
+![alt text](oleksaur.jpg)

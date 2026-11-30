@@ -38,14 +38,14 @@ categories:
 
 ## Як все починалося
 
-![Verter-01](image.png)
-![Verter-02](image-1.png)
+![Verter-01](image.jpg)
+![Verter-02](image-1.jpg)
 
 ## Як все закінчилося
 
-![Розкручений](image-2.png)
-![Розпиляний](image-3.png)
-![alt text](image-4.png)
-![alt text](image-5.png)
-![alt text](image-6.png)
-![Похований](image-7.png)
+![Розкручений](image-2.jpg)
+![Розпиляний](image-3.jpg)
+![alt text](image-4.jpg)
+![alt text](image-5.jpg)
+![alt text](image-6.jpg)
+![Похований](image-7.jpg)

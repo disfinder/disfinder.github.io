@@ -82,7 +82,7 @@ Even the upgraded 486 wasn't enough for studying, but hardware was becoming more
 ~~No photos found yet.~~
 A photo did turn up from the time the Duron had already been passed down to my parents, though before Linux was installed on it — 2007.
 
-{{< img-thumb-cap "computers/0030-duron/image.png" "400x" >}}Duron 750{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0030-duron/image.jpg" "400x" >}}Duron 750{{</ img-thumb-cap >}}
 
 ### GeForce 32 MB Video Card
 
@@ -120,7 +120,7 @@ Time came to upgrade, and selling my old laptop I swapped it for almost the same
 
 For some reason I bought a netbook. Read about them and got one. By that point they'd already stopped making them, because — unlike me — most people had figured out that nobody needed netbooks. So I bought a used one with a worn-out battery.
 
-{{< img-thumb-cap "computers/0060-acer-eee/image.png" "400x" >}}Acer eeePC{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0060-acer-eee/image.jpg" "400x" >}}Acer eeePC{{</ img-thumb-cap >}}
 
 ## 2016: Macbook Pro 2014 13"
 
@@ -137,10 +137,10 @@ At the time I wasn't ready to spend thousands of dollars on a computer, so I fou
 Needless to say, nothing was upgraded in this laptop except the thermal paste.
 
 
-{{< img-thumb-cap "computers/0070-macbook2014/image.png" "400x" >}}Macbook Pro 2014"{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0070-macbook2014/image.jpg" "400x" >}}Macbook Pro 2014"{{</ img-thumb-cap >}}
 
 
-{{< img-thumb-cap "computers/0070-macbook2014/image-02.png" "400x" >}}Macbook Pro 2014"{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0070-macbook2014/image-02.jpg" "400x" >}}Macbook Pro 2014"{{</ img-thumb-cap >}}
 
 ## 2022: Macbook Pro 2021 M1 14"
 
@@ -152,7 +152,7 @@ Needless to say, nothing was upgraded in this laptop except the thermal paste.
 |  Screen        | 3024 × 1964    |
 |  Price         | $4000          |
 
-{{< img-thumb-cap "computers/0080-macbook-m1/image-01.png" "400x" >}}Macbook Pro M1 Max 2021"{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0080-macbook-m1/image-01.jpg" "400x" >}}Macbook Pro M1 Max 2021"{{</ img-thumb-cap >}}
 
 
-{{< img-thumb-cap "computers/0080-macbook-m1/image-02.png" "400x" >}}Macbook Pro M1 Max 2021"{{</ img-thumb-cap >}}
+{{< img-thumb-cap "computers/0080-macbook-m1/image-02.jpg" "400x" >}}Macbook Pro M1 Max 2021"{{</ img-thumb-cap >}}

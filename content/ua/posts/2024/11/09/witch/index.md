@@ -11,6 +11,6 @@ tags:
 Прибула "Відьма"
 <!--more-->
 
-{{< img-thumb-cap "tools/witch/box.png" "200x" >}}Коробка{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/witch/box.jpg" "200x" >}}Коробка{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "tools/witch/knife.png" "200x" >}}Ніж{{</ img-thumb-cap >}}
+{{< img-thumb-cap "tools/witch/knife.jpg" "200x" >}}Ніж{{</ img-thumb-cap >}}

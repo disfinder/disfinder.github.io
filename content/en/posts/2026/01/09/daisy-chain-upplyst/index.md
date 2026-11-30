@@ -18,7 +18,7 @@ Well, not exactly IKEA ones.
 
 There's this IKEA lamp called [UPPLYST](https://www.ikea.com/us/en/p/upplyst-led-wall-lamp-cloud-white-40440832/) — a white cloud for children's rooms. Relatively affordable, not too bright for a bedroom, and aesthetically pleasing.
 
-{{< img-thumb-cap "cloud-lamps/ikea-upplyst.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "cloud-lamps/ikea-upplyst.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 We bought a few of them for our kid's bedroom, and that's when an extra challenge appeared: for safety reasons, each lamp has a power supply that converts the 110 volts from the outlet to what seems like 20 volts to power the lamp. The idea being that if a child chews on the cord, the shock will be weaker.
 But that power brick is quite a chunky thing — it takes up space in the outlet and only powers one lamp. I started thinking about how to connect all of them so they turn on together, since individual control wasn't something I needed.
@@ -39,11 +39,11 @@ On Amazon I found something that would fit inside — [daisy-chain cabinet light
 Over the course of a few weeks, with breaks, I printed those lamp housings. Along the way I made some small improvements to the model — originally it consisted of many parts, probably to allow the front panel and frame to be printed in different colors, but that would require gluing, so I merged them in the slicer to print as a single piece.
 I also added holes for bolts to attach the front panel to the back, which is why all 4 housings ended up being slightly different internally.
 
-{{< img-thumb-cap "cloud-lamps/production-01.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "cloud-lamps/production-01.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
-{{< img-thumb-cap "cloud-lamps/production-02.png" "400x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "cloud-lamps/production-02.jpg" "400x" >}}{{</ img-thumb-cap >}}
 
 
 ## Result
 
-{{< img-thumb-cap "cloud-lamps/result.png" "600x" >}}{{</ img-thumb-cap >}}
+{{< img-thumb-cap "cloud-lamps/result.jpg" "600x" >}}{{</ img-thumb-cap >}}

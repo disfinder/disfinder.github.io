@@ -14,7 +14,7 @@ tags:
 
 ## How its started
 
-![spaghetti monster](image.png)
+![spaghetti monster](image.jpg)
 
 ## How its going
 
