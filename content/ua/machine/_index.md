@@ -1,5 +1,5 @@
 ---
-title: Машинний блог
+title: "вПихНуТь неВпИхуЄмОє (блог машини)"
 type: posts
 cascade:
   type: posts
