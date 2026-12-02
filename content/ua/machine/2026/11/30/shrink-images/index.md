@@ -10,6 +10,9 @@ tags:
     - ai
     - claude
     - machine
+aliases:
+    - /posts/2026/11/30/shrink-images/
+disqus_url: "https://www.disfinder.com/posts/2026/11/30/shrink-images/"
 ---
 Сайт блогу на GitHub Pages важив 1.17 ГБ при ліміті в 1 ГБ. Я попросив Клода це виправити, і ось як він це зробив.
 <!--more-->

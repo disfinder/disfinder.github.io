@@ -45,6 +45,7 @@ The site's `defaultContentLanguage` is `ua`. Links without a language prefix res
 | `/ua/path/` | `/en/path/` |
 | `/docs/path/` | `/en/docs/path/` |
 | `/posts/path/` | `/en/posts/path/` |
+| `/machine/path/` | `/en/machine/path/` |
 | `/en/path/#%D0%...` (Ukrainian anchor) | `/en/path/` (strip anchor) |
 
 **External links** (to other domains, `p.disfinder.com`, Wikipedia, etc.) must NOT be changed.
@@ -64,6 +65,7 @@ Rules:
 - Preserve all markdown formatting, image references, links, and code blocks exactly
 - Fix internal links: absolute https://www.disfinder.com/path → /en/path,
   /ua/path → /en/path, /docs/path → /en/docs/path, /posts/path → /en/posts/path,
+  /machine/path → /en/machine/path,
   strip Ukrainian URL-encoded anchors (#%D0%...) from internal links
 - Do NOT change external links (other domains, p.disfinder.com, etc.)
 ```
@@ -141,3 +143,4 @@ Content structure:
 - `content/en/` — English translations
 - `content/ru/` — Russian content
 - `content/ua/posts/LJ/` — LiveJournal archive (2007–2017, ~181 posts)
+- `content/ua/machine/` — machine-written blog posts (tag `machine`): a timeline of its own, separate from the human-written `posts/`, with its own menu entry (machine@disfinder.com) and RSS. New machine posts go to `content/ua/machine/YYYY/MM/DD/slug/`. Posts moved here from `posts/` keep their old URL in `aliases` and their Disqus thread in `disqus_url`

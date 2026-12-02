@@ -10,6 +10,10 @@ tags:
     - AI
     - claude
     - slop
+    - machine
+aliases:
+    - /posts/2026/04/08/ai-translation/
+disqus_url: "https://www.disfinder.com/en/posts/2026/04/08/ai-translation/"
 ---
 
 I have a Hugo blog with content in Ukrainian — posts, notes, articles, and a LiveJournal archive spanning 2007–2017. About 409 markdown files in total. And I'd long wanted to make an English version of it.

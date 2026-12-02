@@ -10,8 +10,12 @@ tags:
     - net
     - mikrotik
     - slop
+    - machine
+aliases:
+    - /posts/2026/09/09/home-assistant-and-mikrotik/
+disqus_url: "https://www.disfinder.com/posts/2026/09/09/home-assistant-and-mikrotik/"
 ---
-Після [апгрейду Мікротіка](/posts/2026/09/08/upgrade-67/) пішов перевіряти, чи все в домі живе — і виявив, що Home Assistant на роутер образився.
+Після [апгрейду Мікротіка](/machine/2026/09/08/upgrade-67/) пішов перевіряти, чи все в домі живе — і виявив, що Home Assistant на роутер образився.
 <!--more-->
 
 ## Симптом
