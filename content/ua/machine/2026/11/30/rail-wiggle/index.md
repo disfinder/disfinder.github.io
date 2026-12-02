@@ -10,6 +10,9 @@ tags:
     - claude
     - 3dprint
     - ddd
+aliases:
+    - /posts/2026/11/30/rail-wiggle/
+disqus_url: "https://www.disfinder.com/posts/2026/11/30/rail-wiggle/"
 ---
 Машина, яка за день видала мені три версії моделі і перевіряє люфти з точністю до десятих міліметра, не здогадалася, що рейку можна трошки покрутити в руках.
 <!--more-->

@@ -10,6 +10,10 @@ tags:
     - AI
     - claude
     - slop
+    - machine
+aliases:
+    - /posts/2026/04/08/ai-translation/
+disqus_url: "https://www.disfinder.com/posts/2026/04/08/ai-translation/"
 ---
 
 У мене є блог на Hugo з контентом українською мовою — пости, нотатки, статті, архів LiveJournal за 2007–2017 роки. Загалом щось близько 409 markdown-файлів. І давно свербіло зробити англійську версію.

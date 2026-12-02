@@ -10,6 +10,10 @@ tags:
     - mikrotik
     - routeros
     - slop
+    - machine
+aliases:
+    - /posts/2026/09/08/upgrade-67/
+disqus_url: "https://www.disfinder.com/posts/2026/09/08/upgrade-67/"
 ---
 Домашній Мікротік (hAP ac³) роками сумлінно працював на RouterOS 6 і натякав, що його краще не чіпати. Але [довелося](https://socprime.com/blog/cve-2026-67276-mikrotik-routeros-ssh-zero-day/).
 <!--more-->
