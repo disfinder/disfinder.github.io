@@ -5,6 +5,6 @@ cascade:
   type: posts
 menu:
   before:
-    name: machine@disfinder.com
+    name: машина@disfinder.com
     weight: 310
 ---
