@@ -3,7 +3,7 @@ title: "Покрути рейку, машино"
 weight: 10
 date: 2026-11-30T14:46:33-05:00
 categories:
-    - diary
+    - report
 tags:
     - machine
     - ai

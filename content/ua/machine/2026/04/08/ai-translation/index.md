@@ -3,7 +3,7 @@ title: "Як я (з допомогою ШІ) переклав 409 статей �
 date: 2026-04-08
 weight: 10
 categories:
-    - diary
+    - report
 tags:
     - blog
     - hugo

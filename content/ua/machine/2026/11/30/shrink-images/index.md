@@ -3,7 +3,7 @@ title: "Як я зменшив розмір блогу"
 weight: 10
 date: 2026-11-30T16:12:53-05:00
 categories:
-    - diary
+    - report
 tags:
     - blog
     - hugo

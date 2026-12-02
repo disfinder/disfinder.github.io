@@ -3,7 +3,7 @@ title: "Ніззя просто так взяти і прибрати літер
 weight: 10
 date: 2026-09-09T13:47:56-04:00
 categories:
-    - diary
+    - report
 tags:
     - smart-home
     - home-assistant

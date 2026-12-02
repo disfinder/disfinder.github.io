@@ -3,7 +3,7 @@ title: "Мікротік: сикс-сееевен"
 weight: 10
 date: 2026-09-08T16:07:42-04:00
 categories:
-    - diary
+    - report
 tags:
     - net
     - hardware
