@@ -1,0 +1,45 @@
+{{- /* Copy of themes/hugo-book/layouts/_partials/docs/languages.html with a Google Translate fallback for English; keep in sync with the theme */ -}}
+{{ $bookTranslatedOnly := default false .Site.Params.BookTranslatedOnly }}
+{{ $translations := dict }}
+{{ if (eq $bookTranslatedOnly false ) }}
+  {{ range .Site.Home.Translations }}
+    {{ $translations = merge $translations (dict .Language.Lang .) }}
+  {{ end }}
+{{ end }}
+{{ range .Translations }}
+  {{ $translations = merge $translations (dict .Language.Lang .) }}
+{{ end }}
+
+<ul class="book-languages">
+  <li>
+    <input type="checkbox" id="languages" class="toggle" />
+    <label for="languages" class="flex">
+      <a role="button">
+        <img src="{{ partial "docs/icon" "translate" }}" class="book-icon" alt="{{ partial "docs/text/i18n" "Languages" }}" />
+        {{ $.Site.Language.LanguageName }}
+      </a>
+      <img src="{{ partial "docs/icon" "chevron-right" }}" class="book-icon" alt="{{ partial "docs/text/i18n" "Expand" }}" />
+    </label>
+
+    <ul>
+      {{- /* site override: a Ukrainian page with no English version of its own links "English" to Google Translate of itself */ -}}
+      {{ $own := dict }}
+      {{ range $.Translations }}{{ $own = merge $own (dict .Language.Lang .) }}{{ end }}
+      {{ range .Site.Languages }}
+      {{ if and (not $.IsHome) (eq $.Language.Lang "ua") (eq .Lang "en") (not (index $own "en")) }}
+      <li>
+        <a href="{{ partial "gtranslate-url" $ }}" class="flex flex-auto" rel="nofollow">
+          {{ .LanguageName }} (Google Translate)
+        </a>
+      </li>
+      {{ else }}{{ with index $translations .Lang }}
+      <li>
+        <a href="{{ cond hugo.IsMultihost .Permalink .RelPermalink }}" class="flex flex-auto">
+          {{ .Language.LanguageName }}
+        </a>
+      </li>
+      {{ end }}{{ end }}
+      {{ end }}
+    </ul>
+  </li>
+</ul>

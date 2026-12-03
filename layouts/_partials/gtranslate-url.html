@@ -1,0 +1,7 @@
+{{- /*
+  Google Translate (uk → en) URL of a page, served through the translate.goog proxy:
+  www.disfinder.com/path/ → https://www-disfinder-com.translate.goog/path/?_x_tr_sl=uk&_x_tr_tl=en&_x_tr_hl=en
+  In the host, "-" doubles and "." becomes "-". The site calls Ukrainian "ua"; Google needs "uk".
+*/ -}}
+{{- $host := replace (replace (urls.Parse site.BaseURL).Host "-" "--") "." "-" -}}
+{{- return printf "https://%s.translate.goog%s?_x_tr_sl=uk&_x_tr_tl=en&_x_tr_hl=en" $host .RelPermalink -}}
