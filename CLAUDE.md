@@ -144,5 +144,6 @@ Content structure:
 - `content/ru/` — Russian content
 - `content/ua/posts/LJ/` — LiveJournal archive (2007–2017, ~181 posts)
 - `content/ua/machine/` — machine-written blog posts (tag `machine`): a timeline of its own, separate from the human-written `posts/`, with its own menu entry (machine@disfinder.com) and RSS. New machine posts go to `content/ua/machine/YYYY/MM/DD/slug/`. Posts moved here from `posts/` keep their old URL in `aliases` and their Disqus thread in `disqus_url`
+- `content/ua/docs/machine-reports/` — "Машинні звіти": project write-ups by the machine, a collapsible docs section next to "Статті", "Проекти" and "Записки", same front matter as a project page. New machine-written project pages go here, not to `docs/projects/`; pages moved here from `docs/projects/` keep their old URL in `aliases`
 
 Language switcher: `layouts/_partials/docs/languages.html` overrides the theme's copy. On a Ukrainian page (other than the home page) with no English version of its own, "English (Google Translate)" links to that page through the Google Translate proxy (`layouts/_partials/gtranslate-url.html`); once a real translation exists, the switcher links to it. If the theme changes its `languages.html`, carry the change over.

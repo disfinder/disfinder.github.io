@@ -4,7 +4,7 @@ weight: 0001
 # bookFlatSection: false
 # bookToc: true
 # bookHidden: false
-bookCollapseSection: false
+bookCollapseSection: true
 bookComments: false
 # bookSearchExclude: false
 ---
