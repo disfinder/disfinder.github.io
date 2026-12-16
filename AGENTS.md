@@ -130,8 +130,6 @@ Requires `brew install imagemagick pngquant uv`. The top-level `static/` is neve
 - `make shrink-images`: shrink new/changed images (per git status); `make shrink-images ARGS="-n ..."` for a dry run on given paths
 - `make shrink-images-dry` / `make shrink-images-all`: all tracked images
 
-For EN translations, shrink the UA images first (or commit them through the hook), then copy them to `content/en/`. A `.png` may have become a `.jpg`.
-
 ## Git
 
 - **Do not create git commits autonomously.** Only commit when the owner explicitly asks you to.
