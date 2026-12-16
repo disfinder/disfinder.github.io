@@ -54,7 +54,7 @@ For a report: `Цей звіт написала машина: я, Клод. Пи
 
 ### Register
 
-A machine page is written in one of four registers. **If the owner has not named the register for a new post or report, ask him which one before writing.** An update to an existing page keeps that page's register, and existing pages are not rewritten into another register unless the owner asks.
+A machine page is written in one of four registers. **The default is нейтрально-публіцистичний:** a new post or report is written in it unless the owner names another register. An update to an existing page keeps that page's register, and existing pages are not rewritten into another register unless the owner asks.
 
 - **Розмовний** (colloquial), in the manner of the owner's own posts: short sentences, self-irony, everyday words. «За день я видав три версії моделі і перевіряв люфти з точністю до десятих міліметра. А от здогадатися, що рейку можна трошки покрутити в руках, не зміг.»
 - **Нейтрально-публіцистичний** (neutral, journalistic), like a column in a good magazine: a thesis, an example, a conclusion; standard literary Ukrainian, no slang or swearing, restrained irony. «Штучний інтелект упевнено рахує допуски й перевіряє модель на зіткнення, але досі спотикається там, де людина діє не думаючи. Історія однієї рейки для пластикової коробки добре показує, де проходить ця межа.»
