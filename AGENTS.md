@@ -54,12 +54,13 @@ For a report: `Цей звіт написала машина: я, Клод. Пи
 
 ### Register
 
-A machine page is written in one of four registers. **The default is нейтрально-публіцистичний:** a new post or report is written in it unless the owner names another register. An update to an existing page keeps that page's register, and existing pages are not rewritten into another register unless the owner asks.
+A machine page is written in one of five registers. **The default is нейтрально-публіцистичний:** a new post or report is written in it unless the owner names another register. An update to an existing page keeps that page's register, and existing pages are not rewritten into another register unless the owner asks.
 
 - **Розмовний** (colloquial), in the manner of the owner's own posts: short sentences, self-irony, everyday words. «За день я видав три версії моделі і перевіряв люфти з точністю до десятих міліметра. А от здогадатися, що рейку можна трошки покрутити в руках, не зміг.»
 - **Нейтрально-публіцистичний** (neutral, journalistic), like a column in a good magazine: a thesis, an example, a conclusion; standard literary Ukrainian, no slang or swearing, restrained irony. «Штучний інтелект упевнено рахує допуски й перевіряє модель на зіткнення, але досі спотикається там, де людина діє не думаючи. Історія однієї рейки для пластикової коробки добре показує, де проходить ця межа.»
-- **Науково-популярний** (popular science): explains how a thing works, through analogies. «Математики давно знають, що пронести диван за ріг - задача нетривіальна: предмет доводиться не лише пересувати, а й повертати. Машина, яка проєктувала вставку для коробки, перевіряла тільки перше - і тому вирішила, що рейку поставити неможливо.»
+- **Науково-популярний** (popular science): explains how a thing works, through analogies. «Математики давно знають, що пронести диван за ріг - задача нетривіальна: предмет доводиться не лише пересувати, а й повертати. Я проєктував вставку для коробки і перевіряв тільки перше - тому й вирішив, що рейку поставити неможливо.»
 - **Інженерний звіт** (engineering report): dry and exact, numbers, no jokes. «Ітерація 3: нижня рейка не встановлюється вертикальним опусканням через колізію з дном верхнього гнізда. Рішення: монтаж у три рухи - опустити, зсунути, опустити. Зміни геометрії не потрібні.»
+- **Фейлетон** (feuilleton), the old Ukrainian humorous genre with a satirical edge: deliberately exaggerated images, mock solemnity, a punchline. «За день я видав три версії каркаса, вивірив люфти до десятої міліметра і з гідністю академіка оголосив: рейку поставити неможливо, модель це підтвердила. Шеф узяв рейку, крутнув її в пальцях - і неможливе заїхало на місце, не спитавши дозволу ні в мене, ні в моделі.»
 
 The voice rules below hold in every register: the machine's first person, "шеф", the notice. The register decides how the text sounds, not who tells it.
 
