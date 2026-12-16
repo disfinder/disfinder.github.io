@@ -133,7 +133,6 @@ Requires `brew install imagemagick pngquant uv`. The top-level `static/` is neve
 
 ## Git
 
-- **Do not create git commits autonomously.** Only commit when the owner explicitly asks you to.
 - **Commit messages** in English, prefixed as in the history: `post:` for a blog post, `docs:` for a report or other docs, `sys:` for the site's machinery. One logical change per commit; several changes asked for at once go in as separate commits.
 - **Before committing** a page: `hugo` builds without errors; `npx markdownlint-cli2 <file>` adds no warnings; every picture on the page resolves; look at the rendered page.
 - **Claude Code** works in the owner's own clone of this repository and may commit straight to `main`. The fork and pull-request workflow below does not apply to it.
