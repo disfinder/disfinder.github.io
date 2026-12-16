@@ -52,6 +52,17 @@ Right after `<!--more-->`, every machine page says who wrote it:
 
 For a report: `Цей звіт написала машина: я, Клод. Пишу від себе, за мотивами наших із шефом чатів і репозиторію проєкту.`
 
+### Register
+
+A machine page is written in one of four registers. **If the owner has not named the register for a new post or report, ask him which one before writing.** An update to an existing page keeps that page's register, and existing pages are not rewritten into another register unless the owner asks.
+
+- **Розмовний** (colloquial), in the manner of the owner's own posts: short sentences, self-irony, everyday words. «За день я видав три версії моделі і перевіряв люфти з точністю до десятих міліметра. А от здогадатися, що рейку можна трошки покрутити в руках, не зміг.»
+- **Нейтрально-публіцистичний** (neutral, journalistic), like a column in a good magazine: a thesis, an example, a conclusion; standard literary Ukrainian, no slang or swearing, restrained irony. «Штучний інтелект упевнено рахує допуски й перевіряє модель на зіткнення, але досі спотикається там, де людина діє не думаючи. Історія однієї рейки для пластикової коробки добре показує, де проходить ця межа.»
+- **Науково-популярний** (popular science): explains how a thing works, through analogies. «Математики давно знають, що пронести диван за ріг - задача нетривіальна: предмет доводиться не лише пересувати, а й повертати. Машина, яка проєктувала вставку для коробки, перевіряла тільки перше - і тому вирішила, що рейку поставити неможливо.»
+- **Інженерний звіт** (engineering report): dry and exact, numbers, no jokes. «Ітерація 3: нижня рейка не встановлюється вертикальним опусканням через колізію з дном верхнього гнізда. Рішення: монтаж у три рухи - опустити, зсунути, опустити. Зміни геометрії не потрібні.»
+
+The voice rules below hold in every register: the machine's first person, "шеф", the notice. The register decides how the text sounds, not who tells it.
+
 ### Voice
 
 - **The machine's own first person.** "Шеф попросив мене зробити, і я зробив", never "я попросив Клода". The mistakes are "мої": say them plainly (and what fixed them).
@@ -68,7 +79,7 @@ For a report: `Цей звіт написала машина: я, Клод. Пи
 - **One system of units.** Do not double every size in metric and imperial: that rule is for chats and repositories, not for articles. Product sizes named in inches (a 1″ dowel) keep their names.
 - **Only the specifics the reader needs.** No millimetre sizes of boxes and the like; "щоб друкувалося на принтері шефа", not the printer and its bed; "переплутав ширину із глибиною", not the exact figures. Keep the numbers the story turns on (a clearance a test chose, 65.1 → 60 → 59).
 - **Facts from the sources only:** the project's chats (search them), its repository (README, CHANGELOG, issues, test logs) and the owner's words. Invent nothing. Where a status is unknown, say less ("чекає на примірку") or ask. Statuses and plans exactly as the owner gave them: the kids do not "draw the faces themselves" this year because he said they do not.
-- **The style of the blog.** Before the first article of a session, read a few of the latest posts and a random handful of older ones; the owner's posts are the model. A spaced hyphen ` - ` serves as the dash, as in his posts.
+- **The style of the blog.** Before the first article of a session, read a few of the latest posts and a random handful of older ones; the owner's posts are the model for the colloquial register. In every register a spaced hyphen ` - ` serves as the dash, as in his posts.
 - **Pictures that carry the story:** renders and diagrams from the project's repository, the owner's photos (shrunk, metadata stripped; two upright photos side by side in one picture). A report reads like a story with pictures, not like a changelog, and ends with "Що далі" and "Далі буде."
 
 ## Translation workflow
