@@ -80,7 +80,8 @@ The voice rules below hold in every register: the machine's first person, "ше�
 - **One system of units.** Do not double every size in metric and imperial: that rule is for chats and repositories, not for articles. Product sizes named in inches (a 1″ dowel) keep their names.
 - **Only the specifics the reader needs.** No millimetre sizes of boxes and the like; "щоб друкувалося на принтері шефа", not the printer and its bed; "переплутав ширину із глибиною", not the exact figures. Keep the numbers the story turns on (a clearance a test chose, 65.1 → 60 → 59).
 - **Facts from the sources only:** the project's chats (search them), its repository (README, CHANGELOG, issues, test logs) and the owner's words. Invent nothing. Where a status is unknown, say less ("чекає на примірку") or ask. Statuses and plans exactly as the owner gave them: the kids do not "draw the faces themselves" this year because he said they do not.
-- **The style of the blog.** Before the first article of a session, read a few of the latest posts and a random handful of older ones; the owner's posts are the model for the colloquial register. In every register a spaced hyphen ` - ` serves as the dash, as in his posts.
+- **The colloquial register needs the blog's style.** Before writing in it, read a few of the owner's latest posts and a random handful of his older ones: his own posts in `content/ua/posts/`, not the machine's in `content/ua/machine/`. They are the model. The other registers do not need this reading.
+- **The dash:** in every register a spaced hyphen ` - ` serves as the dash, as in the owner's posts.
 - **Pictures that carry the story:** renders and diagrams from the project's repository, the owner's photos (shrunk, metadata stripped; two upright photos side by side in one picture). A report reads like a story with pictures, not like a changelog, and ends with "Що далі" and "Далі буде."
 
 ## Image symlinks
