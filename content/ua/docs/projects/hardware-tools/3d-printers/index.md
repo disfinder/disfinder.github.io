@@ -18,7 +18,7 @@ date: 2024-01-06T21:20:06-05:00
 {{< img-thumb-cap "3d_printers/ender/testing_print.jpg" "200x" >}}Перевірка рівності столу{{</ img-thumb-cap >}}
 {{< img-thumb-cap "3d_printers/ender/benchy.jpg" "200x" >}}Кораблик{{</ img-thumb-cap >}}
 
-## Bambulab A1 Mini
+## BambuLab A1 Mini
 
 Погравшися із Ендером, за порадою друзів я купив [A1 mini](https://bambulab.com/en-us/a1-mini)
 
@@ -36,7 +36,7 @@ date: 2024-01-06T21:20:06-05:00
 І із тим, що потягнув - впоралася впʼятеро швидше.
 {{< img-thumb-cap "3d_printers/eva/propeller.jpg" "200x" >}}propeller{{</ img-thumb-cap >}}
 
-## Babmulab X1 Carbon
+## BambuLab X1 Carbon
 
 ```
 Order Placed: Mar 14, 2024, 06:29
@@ -62,7 +62,7 @@ Order Placed: Mar 14, 2024, 06:29
 
 {{< img-thumb-cap "3d_printers/calculon/x1c-003.jpg" "200x" >}}{{</ img-thumb-cap >}}
 
-## Babmulab P1S
+## BambuLab P1S
 
 #2025-12-08
 
@@ -92,7 +92,7 @@ Order Placed: Mar 14, 2024, 06:29
 
 
 ## BambuLab X2D
-Якось так виглядало, що куплений із рук P1S чудово справляється із усіма моїми задачами, тому коли я побачив знижки на X2D - із [Калькулоном](#babmulab-x1-carbon) довелося попрощатися.
+Якось так виглядало, що куплений із рук P1S чудово справляється із усіма моїми задачами, тому коли я побачив знижки на X2D - із [Калькулоном](#bambulab-x1-carbon) довелося попрощатися.
 
 Продався він (із багатьма допами - ноззлами, фільтрами, тощо) хоч і за набагааато дешевше, аніж купився - та все ж $600 є $600, і якщо врахувати цю цифру при покупці нового [X2D2](#bambulab-x2d) - виявилося що апргейд на:
 - AMS2 Pro (яка вміє сушити філамент)
